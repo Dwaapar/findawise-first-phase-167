@@ -1,0 +1,9 @@
+{
+  "name": "empire-client",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build": "vite build --outDir ../dist/public"
+  },
+  "devDependencies": {}
+}

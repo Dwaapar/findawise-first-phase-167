@@ -1,0 +1,24 @@
+{
+  "timestamp": "2025-07-30T23:22:06.542Z",
+  "pluginStates": {},
+  "configurations": {},
+  "executionQueue": [],
+  "criticalData": {
+    "stats": {
+      "totalPlugins": 3,
+      "totalInstances": 0,
+      "totalExecutions": 0,
+      "popularPlugins": [],
+      "recentActivity": [],
+      "healthSummary": {
+        "healthy": 0,
+        "warning": 0,
+        "critical": 0,
+        "unknown": 0
+      }
+    },
+    "healthSummary": [],
+    "timestamp": "2025-07-30T23:22:06.543Z",
+    "version": "1.0.0"
+  }
+}

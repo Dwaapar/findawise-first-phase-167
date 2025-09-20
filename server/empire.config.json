@@ -1,0 +1,45 @@
+{
+  "version": "1.0.0",
+  "environment": "development",
+  "modules": [
+    "core",
+    "neurons",
+    "federation",
+    "ai-ml"
+  ],
+  "databases": {
+    "postgresql": {
+      "url": "postgresql://neondb_owner:npg_gaJdNhv7GeZ4@ep-old-shadow-afi3p51u.c-2.us-west-2.aws.neon.tech/neondb?sslmode=require"
+    }
+  },
+  "cloud": {
+    "providers": [
+      "replit"
+    ],
+    "regions": [
+      "us-east-1"
+    ]
+  },
+  "deployment": {
+    "strategy": "blue-green",
+    "healthChecks": [
+      "/api/health",
+      "/api/db-health"
+    ],
+    "rollbackOnFailure": true,
+    "maxRetries": 3,
+    "timeout": 300000
+  },
+  "monitoring": {
+    "enabled": true,
+    "interval": 30000,
+    "alerting": true,
+    "healthCheckTimeout": 10000
+  },
+  "backup": {
+    "enabled": true,
+    "retentionDays": 90,
+    "autoBackup": true,
+    "schedule": "0 2 * * *"
+  }
+}
